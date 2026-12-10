@@ -5,7 +5,7 @@ https://rosalindjackson.github.io/naiwa-christmas-tree/christmas-tree/
 
 **圣诞快乐~**
 
-每个圣诞都有善良的奶蛙和您一起度过，即使天气寒冷，也有暖心的可爱生物相伴哦:)
+每个圣诞都有善良的奶蛙和你一起度过，即使天气寒冷，也有暖心的可爱生物相伴哦~
 
 
 #
